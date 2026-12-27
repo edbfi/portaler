@@ -4,8 +4,8 @@
   "license": "AGPL-3.0-or-later",
   "dependencies": {
     "@astrojs/svelte": "9.1.7",
-    "@fontsource-variable/bricolage-grotesque": "5.3.1",
-    "@fontsource-variable/inter": "5.3.1",
+    "@fontsource-variable/bricolage-grotesque": "6.0.1",
+    "@fontsource-variable/inter": "6.0.1",
     "@unocss/astro": "66.15.0",
     "astro": "7.5.3",
     "svelte": "5.63.0",
