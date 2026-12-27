@@ -6,8 +6,8 @@
       "name": "portaler",
       "dependencies": {
         "@astrojs/svelte": "9.1.7",
-        "@fontsource-variable/bricolage-grotesque": "5.3.1",
-        "@fontsource-variable/inter": "5.3.1",
+        "@fontsource-variable/bricolage-grotesque": "6.0.1",
+        "@fontsource-variable/inter": "6.0.1",
         "@unocss/astro": "66.15.0",
         "astro": "7.5.3",
         "svelte": "5.63.0",
@@ -158,9 +158,9 @@
 
     "@emnapi/wasi-threads": ["@emnapi/wasi-threads@2.2.0", "", { "dependencies": { "tslib": "^2.4.0" } }, "sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw=="],
 
-    "@fontsource-variable/bricolage-grotesque": ["@fontsource-variable/bricolage-grotesque@5.3.1", "", {}, "sha512-fa9c5GsthD47je1Lx62e/n5/fFnVwnpi5pzVgWGeCwhuNuJF6Bcw8Uoocj+QdJwxeER1QyiOF4rMlc4kuEGVhQ=="],
+    "@fontsource-variable/bricolage-grotesque": ["@fontsource-variable/bricolage-grotesque@6.0.1", "", {}, "sha512-329Nr6FZzTYvsL07LhjmZIGAgT+ep3sDwHl1OAIyYPZ8HN7SAWDSIJili++NNrrNRYxFGKhnTHHq5lbvlOvYRA=="],
 
-    "@fontsource-variable/inter": ["@fontsource-variable/inter@5.3.1", "", {}, "sha512-McJ04rv2/XRd98ijTMKdCTKTDn3DLEiKQ3ZwZ2/DZ+SZPLDVyBkmECYEOV322SwIljiiUzis+IZ6NxZ7+bUPQQ=="],
+    "@fontsource-variable/inter": ["@fontsource-variable/inter@6.0.1", "", {}, "sha512-VFakf7imBMTVCdtuReS2pq/Bg7oD+aN6iEl50LgA9Xtw8+IiI94JDRfTNhzbtSrOB5a30GddSB0xLOxqvaa8Hw=="],
 
     "@iconify-json/lucide": ["@iconify-json/lucide@1.2.169", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-GnhLzCgHttslo1V6BpHHDVh12jlEoG0xkpSxrCjMU4k3iJBBeWrOudNNgc6xmfDZ3NDc8LSy2kOrsGmwNgI9TQ=="],
 
