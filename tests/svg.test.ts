@@ -1,7 +1,8 @@
 import { expect, test } from "bun:test";
 import { svgoOptimizer } from "astro/config";
 
-// Exercise SVGO's selector adapter while it uses the css-select override.
+// The css-select override only covers SVGO 4.1.0. Recheck bun audit on SVGO updates
+// and remove the override once SVGO resolves domutils >=4.1.0 on its own.
 test("SVG optimization keeps visible descendants and scopes styles to matching elements", async () => {
   const optimizer = svgoOptimizer({ plugins: ["removeHiddenElems", "inlineStyles"] });
   const svg = [
